@@ -1,0 +1,2 @@
+aruco_ros/src/aruco:aruco_ros/src/aruco_msgs:aruco_ros/src/aruco_ros:easy_handeye/easy_handeye:easy_handeye/easy_handeye_msgs:easy_handeye/rqt_easy_handeye
+-DCATKIN_DEVEL_PREFIX=/home/lilian/0924_aruco_ws/devel -DCMAKE_INSTALL_PREFIX=/home/lilian/0924_aruco_ws/install -G Unix Makefiles

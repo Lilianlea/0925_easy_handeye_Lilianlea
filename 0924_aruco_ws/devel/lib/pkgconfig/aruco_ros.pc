@@ -1,0 +1,8 @@
+prefix=/home/lilian/0924_aruco_ws/devel
+
+Name: aruco_ros
+Description: Description of aruco_ros
+Version: 3.1.4
+Cflags: -I/home/lilian/0924_aruco_ws/devel/include -I/home/lilian/0924_aruco_ws/src/aruco_ros/src/aruco_ros/include
+Libs: -L${prefix}/lib -laruco_ros_utils
+Requires: aruco sensor_msgs tf
